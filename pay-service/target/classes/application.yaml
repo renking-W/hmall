@@ -1,0 +1,10 @@
+feign:
+  okhttp:
+    enabled: true # 开启OKHttp连接池支持
+hm:
+  swagger:
+    title: 支付服务接口文档
+    desc: "支付服务接口文档"
+    package: com.hmall.pay.controller
+  db:
+    database: hmall-pay

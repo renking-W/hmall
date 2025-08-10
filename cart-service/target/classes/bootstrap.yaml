@@ -1,0 +1,17 @@
+server:
+  port: 8081
+spring:
+  application:
+    name: cart-service
+  cloud:
+    nacos:
+      server-addr: 192.168.8.4:8848 # nacos地址
+      config:
+        file-extension: yaml
+        shared-configs:
+          - dataId: shared-database.yaml
+          - dataId: shared-swagger.yaml
+          - dataId: shared-log.yaml
+          - dataId: shared-sata.yaml
+  profiles:
+    active: dev

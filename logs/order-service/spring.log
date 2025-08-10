@@ -1,0 +1,747 @@
+20:54:43:693  INFO 16904 --- [main] com.hmall.order.OrderServiceApplication  : The following 1 profile is active: "local"
+20:54:45:086  INFO 16904 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=06e0e5d9-b0c5-377a-b7e6-893a6e12b07d
+20:54:45:156  INFO 16904 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataCoreAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataCoreAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+20:54:45:156  INFO 16904 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'springApplicationContextProvider' of type [io.seata.spring.boot.autoconfigure.provider.SpringApplicationContextProvider] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+20:54:45:157  INFO 16904 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+20:54:45:196  INFO 16904 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'failureHandler' of type [io.seata.tm.api.DefaultFailureHandlerImpl] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+20:54:45:202  INFO 16904 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.commons.config.CommonsConfigAutoConfiguration' of type [org.springframework.cloud.commons.config.CommonsConfigAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+20:54:45:204  INFO 16904 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+20:54:45:204  INFO 16904 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'loadBalancerClientsDefaultsMappingsProvider' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration$$Lambda$568/0x00000008405ed440] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+20:54:45:205  INFO 16904 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'defaultsBindHandlerAdvisor' of type [org.springframework.cloud.commons.config.DefaultsBindHandlerAdvisor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+20:54:45:210  INFO 16904 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'springCloudAlibabaConfiguration' of type [io.seata.spring.boot.autoconfigure.properties.SpringCloudAlibabaConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+20:54:45:212  INFO 16904 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'seataProperties' of type [io.seata.spring.boot.autoconfigure.properties.SeataProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+20:54:45:216  INFO 16904 --- [main] i.s.s.b.a.SeataAutoConfiguration         : Automatically configure Seata
+20:54:45:281  INFO 16904 --- [main] io.seata.config.ConfigurationFactory     : load Configuration from :Spring Configuration
+20:54:45:286  INFO 16904 --- [main] io.seata.config.ConfigurationFactory     : load Configuration from :Spring Configuration
+20:54:45:355  INFO 16904 --- [main] i.s.s.a.GlobalTransactionScanner         : Initializing Global Transaction Clients ... 
+20:54:45:445  INFO 16904 --- [main] i.s.core.rpc.netty.NettyClientBootstrap  : NettyClientBootstrap has started
+20:54:45:604  INFO 16904 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of a4fa0202-71c1-42b2-b48a-c4906bd4533f
+20:54:45:604  INFO 16904 --- [main] com.alibaba.nacos.common.remote.client   : [a4fa0202-71c1-42b2-b48a-c4906bd4533f] RpcClient init label, labels = {module=naming, source=sdk}
+20:54:45:606  INFO 16904 --- [main] com.alibaba.nacos.common.remote.client   : [a4fa0202-71c1-42b2-b48a-c4906bd4533f] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+20:54:45:606  INFO 16904 --- [main] com.alibaba.nacos.common.remote.client   : [a4fa0202-71c1-42b2-b48a-c4906bd4533f] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+20:54:45:606  INFO 16904 --- [main] com.alibaba.nacos.common.remote.client   : [a4fa0202-71c1-42b2-b48a-c4906bd4533f] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+20:54:45:607  INFO 16904 --- [main] com.alibaba.nacos.common.remote.client   : [a4fa0202-71c1-42b2-b48a-c4906bd4533f] Try to connect to server on start up, server: {serverIp = '192.168.8.4', server main port = 8848}
+20:54:45:735  INFO 16904 --- [main] com.alibaba.nacos.common.remote.client   : [a4fa0202-71c1-42b2-b48a-c4906bd4533f] Success to connect to server [192.168.8.4:8848] on start up, connectionId = 1754312084906_192.168.8.1_51888
+20:54:45:735  INFO 16904 --- [main] com.alibaba.nacos.common.remote.client   : [a4fa0202-71c1-42b2-b48a-c4906bd4533f] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+20:54:45:735  INFO 16904 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [a4fa0202-71c1-42b2-b48a-c4906bd4533f] Notify connected event to listeners.
+20:54:45:736  INFO 16904 --- [main] com.alibaba.nacos.common.remote.client   : [a4fa0202-71c1-42b2-b48a-c4906bd4533f] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$474/0x00000008403a3440
+20:54:45:791 ERROR 16904 --- [main] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+20:54:45:792  INFO 16904 --- [main] i.s.s.a.GlobalTransactionScanner         : Transaction Manager Client is initialized. applicationId[order-service] txServiceGroup[hmall]
+20:54:45:802  INFO 16904 --- [main] io.seata.rm.datasource.AsyncWorker       : Async Commit Buffer Limit: 10000
+20:54:45:802  INFO 16904 --- [main] i.s.rm.datasource.xa.ResourceManagerXA   : ResourceManagerXA init ...
+20:54:45:813  INFO 16904 --- [main] i.s.core.rpc.netty.NettyClientBootstrap  : NettyClientBootstrap has started
+20:54:45:813  INFO 16904 --- [main] i.s.s.a.GlobalTransactionScanner         : Resource Manager is initialized. applicationId[order-service] txServiceGroup[hmall]
+20:54:45:814  INFO 16904 --- [main] i.s.s.a.GlobalTransactionScanner         : Global Transaction Clients are initialized. 
+20:54:45:816  INFO 16904 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataDataSourceAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataDataSourceAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+20:54:45:911  INFO 16904 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'com.alibaba.cloud.seata.feign.SeataFeignClientAutoConfiguration$FeignBeanPostProcessorConfiguration' of type [com.alibaba.cloud.seata.feign.SeataFeignClientAutoConfiguration$FeignBeanPostProcessorConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+20:54:45:913  INFO 16904 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'seataFeignObjectWrapper' of type [com.alibaba.cloud.seata.feign.SeataFeignObjectWrapper] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+20:54:45:916  INFO 16904 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+20:54:45:917  INFO 16904 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+20:54:45:918  INFO 16904 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'reactorDeferringLoadBalancerExchangeFilterFunction' of type [org.springframework.cloud.client.loadbalancer.reactive.DeferringLoadBalancerExchangeFilterFunction] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+20:54:46:139  INFO 16904 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8083 (http)
+20:54:46:148  INFO 16904 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+20:54:46:148  INFO 16904 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.75]
+20:54:46:294  INFO 16904 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+20:54:46:294  INFO 16904 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2576 ms
+20:54:46:333  INFO 16904 --- [nacos-grpc-client-executor-5] com.alibaba.nacos.common.remote.client   : [a4fa0202-71c1-42b2-b48a-c4906bd4533f] Receive server push request, request = NotifySubscriberRequest, requestId = 5
+20:54:46:344  INFO 16904 --- [nacos-grpc-client-executor-5] com.alibaba.nacos.common.remote.client   : [a4fa0202-71c1-42b2-b48a-c4906bd4533f] Ack server push request, request = NotifySubscriberRequest, requestId = 5
+20:54:46:487  INFO 16904 --- [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'item-service' URL not provided. Will try picking an instance via load-balancing.
+20:54:46:944  INFO 16904 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+20:54:47:219  INFO 16904 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+20:54:47:303 ERROR 16904 --- [main] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+20:54:48:710  INFO 16904 --- [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'cart-service' URL not provided. Will try picking an instance via load-balancing.
+20:54:50:503  INFO 16904 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+20:54:51:834  INFO 16904 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+20:54:51:888  INFO 16904 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+20:54:53:437  INFO 16904 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+20:54:53:588  INFO 16904 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of 36444992-5bfd-4a91-93ee-6f47934f6e92
+20:54:53:589  INFO 16904 --- [main] com.alibaba.nacos.common.remote.client   : [36444992-5bfd-4a91-93ee-6f47934f6e92] RpcClient init label, labels = {module=naming, source=sdk}
+20:54:53:589  INFO 16904 --- [main] com.alibaba.nacos.common.remote.client   : [36444992-5bfd-4a91-93ee-6f47934f6e92] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+20:54:53:589  INFO 16904 --- [main] com.alibaba.nacos.common.remote.client   : [36444992-5bfd-4a91-93ee-6f47934f6e92] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+20:54:53:589  INFO 16904 --- [main] com.alibaba.nacos.common.remote.client   : [36444992-5bfd-4a91-93ee-6f47934f6e92] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+20:54:53:589  INFO 16904 --- [main] com.alibaba.nacos.common.remote.client   : [36444992-5bfd-4a91-93ee-6f47934f6e92] Try to connect to server on start up, server: {serverIp = '192.168.8.4', server main port = 8848}
+20:54:53:714  INFO 16904 --- [main] com.alibaba.nacos.common.remote.client   : [36444992-5bfd-4a91-93ee-6f47934f6e92] Success to connect to server [192.168.8.4:8848] on start up, connectionId = 1754312092884_192.168.8.1_52093
+20:54:53:714  INFO 16904 --- [main] com.alibaba.nacos.common.remote.client   : [36444992-5bfd-4a91-93ee-6f47934f6e92] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+20:54:53:714  INFO 16904 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [36444992-5bfd-4a91-93ee-6f47934f6e92] Notify connected event to listeners.
+20:54:53:714  INFO 16904 --- [main] com.alibaba.nacos.common.remote.client   : [36444992-5bfd-4a91-93ee-6f47934f6e92] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$474/0x00000008403a3440
+20:54:53:741  INFO 16904 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8083 (http) with context path ''
+20:54:54:268  INFO 16904 --- [nacos-grpc-client-executor-4] com.alibaba.nacos.common.remote.client   : [36444992-5bfd-4a91-93ee-6f47934f6e92] Receive server push request, request = NotifySubscriberRequest, requestId = 11
+20:54:54:276  INFO 16904 --- [nacos-grpc-client-executor-4] com.alibaba.nacos.common.remote.client   : [36444992-5bfd-4a91-93ee-6f47934f6e92] Ack server push request, request = NotifySubscriberRequest, requestId = 11
+20:54:55:085  INFO 16904 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+20:54:55:094  INFO 16904 --- [main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP order-service 192.168.8.1:8083 register finished
+20:54:55:676  INFO 16904 --- [nacos-grpc-client-executor-8] com.alibaba.nacos.common.remote.client   : [36444992-5bfd-4a91-93ee-6f47934f6e92] Receive server push request, request = NotifySubscriberRequest, requestId = 13
+20:54:55:685  INFO 16904 --- [nacos-grpc-client-executor-8] com.alibaba.nacos.common.remote.client   : [36444992-5bfd-4a91-93ee-6f47934f6e92] Ack server push request, request = NotifySubscriberRequest, requestId = 13
+20:54:56:413  INFO 16904 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+20:54:56:413  INFO 16904 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
+20:54:56:417  INFO 16904 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+20:54:56:439  INFO 16904 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+20:54:56:504  INFO 16904 --- [main] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:54:56:645  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:54:56:646  INFO 16904 --- [main] o.s.a.r.l.SimpleMessageListenerContainer : Broker not available; cannot force queue declarations during start: java.io.IOException
+20:54:56:651  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:54:56:768  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:54:56:773 ERROR 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+
+org.springframework.amqp.AmqpIOException: java.io.IOException
+	at org.springframework.amqp.rabbit.support.RabbitExceptionTranslator.convertRabbitAccessException(RabbitExceptionTranslator.java:70) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.connection.AbstractConnectionFactory.createBareConnection(AbstractConnectionFactory.java:603) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.connection.CachingConnectionFactory.createConnection(CachingConnectionFactory.java:725) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.connection.ConnectionFactoryUtils.createConnection(ConnectionFactoryUtils.java:252) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.core.RabbitTemplate.doExecute(RabbitTemplate.java:2210) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.core.RabbitTemplate.execute(RabbitTemplate.java:2183) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.core.RabbitTemplate.execute(RabbitTemplate.java:2163) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.core.RabbitAdmin.getQueueInfo(RabbitAdmin.java:463) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.core.RabbitAdmin.getQueueProperties(RabbitAdmin.java:447) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.attemptDeclarations(AbstractMessageListenerContainer.java:1942) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.redeclareElementsIfNecessary(AbstractMessageListenerContainer.java:1915) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.initialize(SimpleMessageListenerContainer.java:1384) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.run(SimpleMessageListenerContainer.java:1230) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at java.base/java.lang.Thread.run(Thread.java:829) ~[na:na]
+Caused by: java.io.IOException: null
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:129) ~[amqp-client-5.14.2.jar:5.14.2]
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:125) ~[amqp-client-5.14.2.jar:5.14.2]
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:147) ~[amqp-client-5.14.2.jar:5.14.2]
+	at com.rabbitmq.client.impl.AMQConnection.start(AMQConnection.java:439) ~[amqp-client-5.14.2.jar:5.14.2]
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1225) ~[amqp-client-5.14.2.jar:5.14.2]
+	at com.rabbitmq.client.ConnectionFactory.newConnection(ConnectionFactory.java:1173) ~[amqp-client-5.14.2.jar:5.14.2]
+	at org.springframework.amqp.rabbit.connection.AbstractConnectionFactory.connectAddresses(AbstractConnectionFactory.java:641) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.connection.AbstractConnectionFactory.connect(AbstractConnectionFactory.java:616) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	at org.springframework.amqp.rabbit.connection.AbstractConnectionFactory.createBareConnection(AbstractConnectionFactory.java:566) ~[spring-rabbit-2.4.12.jar:2.4.12]
+	... 12 common frames omitted
+Caused by: com.rabbitmq.client.ShutdownSignalException: connection error; protocol method: #method<connection.close>(reply-code=530, reply-text=NOT_ALLOWED - vhost /hmall not found, class-id=10, method-id=40)
+	at com.rabbitmq.utility.ValueOrException.getValue(ValueOrException.java:66) ~[amqp-client-5.14.2.jar:5.14.2]
+	at com.rabbitmq.utility.BlockingValueOrException.uninterruptibleGetValue(BlockingValueOrException.java:36) ~[amqp-client-5.14.2.jar:5.14.2]
+	at com.rabbitmq.client.impl.AMQChannel$BlockingRpcContinuation.getReply(AMQChannel.java:502) ~[amqp-client-5.14.2.jar:5.14.2]
+	at com.rabbitmq.client.impl.AMQChannel.privateRpc(AMQChannel.java:293) ~[amqp-client-5.14.2.jar:5.14.2]
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:141) ~[amqp-client-5.14.2.jar:5.14.2]
+	... 18 common frames omitted
+
+20:54:56:775  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:54:56:891  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:54:56:900  INFO 16904 --- [main] com.hmall.order.OrderServiceApplication  : Started OrderServiceApplication in 19.252 seconds (JVM running for 20.383)
+20:54:56:905  INFO 16904 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=order-service, group=DEFAULT_GROUP
+20:54:56:905  INFO 16904 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=order-service-local.yaml, group=DEFAULT_GROUP
+20:54:56:906  INFO 16904 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=order-service.yaml, group=DEFAULT_GROUP
+20:55:01:954  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@12128849: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+20:55:01:957  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:55:01:962 ERROR 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+20:55:01:963  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:55:01:963  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:55:02:091  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:55:07:182  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@5a1569ed: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+20:55:07:183  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-3] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:55:07:187 ERROR 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-3] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+20:55:07:187  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-3] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:55:07:187  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:55:07:306  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:55:12:423  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-3] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@15e8eaf9: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+20:55:12:424  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-4] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:55:12:428 ERROR 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-4] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+20:55:12:428  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-4] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:55:12:428  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:55:12:546  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:55:17:703  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-4] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@69c8a438: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+20:55:17:705  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-5] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:55:17:827 ERROR 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-5] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+20:55:17:827  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:55:17:827  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-5] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:55:17:949  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:55:23:043  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-5] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@4f3c0d67: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+20:55:23:044  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-6] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:55:23:048 ERROR 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-6] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+20:55:23:048  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-6] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:55:23:048  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:55:23:166  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:55:28:296  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-6] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@52e438f4: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+20:55:28:298  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-7] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:55:28:421 ERROR 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-7] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+20:55:28:421  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:55:28:421  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-7] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:55:28:544  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:55:33:632  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-7] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@74bd0006: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+20:55:33:633  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-8] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:55:33:756 ERROR 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-8] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+20:55:33:757  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:55:33:757  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-8] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:55:33:762  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:55:38:875  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-8] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@2a0a9a86: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+20:55:38:876  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-9] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:55:38:999 ERROR 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-9] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+20:55:38:999  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:55:38:999  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-9] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:55:39:122  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:55:44:212  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-9] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@404c401: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+20:55:44:213  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-10] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:55:44:335 ERROR 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-10] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+20:55:44:336  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-10] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:55:44:336  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:55:44:458  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:55:45:445 ERROR 16904 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+20:55:45:814 ERROR 16904 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+20:55:49:462  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-10] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@62bda31b: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+20:55:49:464  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-11] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:55:49:585 ERROR 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-11] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+20:55:49:585  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-11] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:55:49:585  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:55:49:709  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:55:54:868  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-11] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@1f7a8fcf: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+20:55:54:870  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-12] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:55:54:991 ERROR 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-12] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+20:55:54:991  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-12] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:55:54:991  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:55:55:113  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:55:55:452 ERROR 16904 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+20:55:55:822 ERROR 16904 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+20:56:00:294  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-12] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@10aa7a1c: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+20:56:00:296  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-13] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:56:00:300 ERROR 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-13] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+20:56:00:300  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-13] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:56:00:300  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:56:00:418  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:56:05:441 ERROR 16904 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+20:56:05:581  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-13] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@1dda09e6: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+20:56:05:583  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-14] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:56:05:704 ERROR 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-14] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+20:56:05:704  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:56:05:704  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-14] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:56:05:827 ERROR 16904 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+20:56:05:827  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:56:10:970  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-14] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@6fcd02b5: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+20:56:10:972  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-15] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:56:10:975 ERROR 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-15] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+20:56:10:975  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-15] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:56:10:976  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:56:11:092  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:56:15:448 ERROR 16904 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+20:56:15:819 ERROR 16904 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+20:56:16:204  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-15] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@3f58a089: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+20:56:16:205  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-16] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:56:16:327 ERROR 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-16] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+20:56:16:328  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-16] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:56:16:328  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:56:16:451  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:56:21:629  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-16] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@46e918a1: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+20:56:21:630  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-17] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:56:21:769 ERROR 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-17] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+20:56:21:769  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:56:21:769  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-17] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:56:21:783  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:56:25:443 ERROR 16904 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+20:56:25:813 ERROR 16904 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+20:56:26:815  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-17] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@24d8454f: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+20:56:26:817  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-18] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:56:26:939 ERROR 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-18] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+20:56:26:939  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:56:26:939  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-18] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:56:27:062  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:56:31:001  INFO 16904 --- [nacos-grpc-client-executor-28] com.alibaba.nacos.common.remote.client   : [a4fa0202-71c1-42b2-b48a-c4906bd4533f] Receive server push request, request = NotifySubscriberRequest, requestId = 22
+20:56:31:009  INFO 16904 --- [nacos-grpc-client-executor-28] com.alibaba.nacos.common.remote.client   : [a4fa0202-71c1-42b2-b48a-c4906bd4533f] Ack server push request, request = NotifySubscriberRequest, requestId = 22
+20:56:32:189  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-18] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@10517f1b: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+20:56:32:191  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-19] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:56:32:313 ERROR 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-19] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+20:56:32:313  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:56:32:313  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-19] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:56:32:436  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:56:35:439 ERROR 16904 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+20:56:35:823 ERROR 16904 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+20:56:37:551  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-19] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@5292ffeb: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+20:56:37:553  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-20] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:56:37:674 ERROR 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-20] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+20:56:37:675  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-20] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:56:37:675  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:56:37:798  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:56:43:004  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-20] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@5f3956b4: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+20:56:43:006  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-21] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:56:43:126 ERROR 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-21] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+20:56:43:126  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-21] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:56:43:126  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:56:43:249  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:56:45:439 ERROR 16904 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+20:56:45:825 ERROR 16904 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : no available service found in cluster 'default', please make sure registry config correct and keep your seata server running
+20:56:48:354  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-21] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@573d7c45: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+20:56:48:356  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-22] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:56:48:479 ERROR 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-22] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+20:56:48:479  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-22] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:56:48:479  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:56:48:602  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:56:53:735  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-22] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@433b0f17: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+20:56:53:737  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-23] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:56:53:859 ERROR 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-23] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+20:56:53:859  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-23] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:56:53:859  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:56:53:982  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:56:55:445  INFO 16904 --- [timeoutChecker_1_1] i.s.c.r.netty.NettyClientChannelManager  : will connect to 192.168.8.4:8099
+20:56:55:653  INFO 16904 --- [timeoutChecker_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : NettyPool create channel to transactionRole:TMROLE,address:192.168.8.4:8099,msg:< RegisterTMRequest{applicationId='order-service', transactionServiceGroup='hmall'} >
+20:56:55:813  INFO 16904 --- [timeoutChecker_2_1] i.s.c.r.netty.NettyClientChannelManager  : will connect to 192.168.8.4:8099
+20:56:55:814  INFO 16904 --- [timeoutChecker_2_1] i.s.c.rpc.netty.RmNettyRemotingClient    : RM will register :jdbc:mysql://192.168.8.4:3306/hmall-order
+20:56:55:814  INFO 16904 --- [timeoutChecker_2_1] i.s.core.rpc.netty.NettyPoolableFactory  : NettyPool create channel to transactionRole:RMROLE,address:192.168.8.4:8099,msg:< RegisterRMRequest{resourceIds='jdbc:mysql://192.168.8.4:3306/hmall-order', applicationId='order-service', transactionServiceGroup='hmall'} >
+20:56:56:018  INFO 16904 --- [timeoutChecker_2_1] i.s.c.rpc.netty.RmNettyRemotingClient    : register RM success. client version:1.5.2, server version:1.5.2,channel:[id: 0x76377f78, L:/192.168.8.1:52294 - R:/192.168.8.4:8099]
+20:56:56:018  INFO 16904 --- [timeoutChecker_1_1] i.s.c.rpc.netty.TmNettyRemotingClient    : register TM success. client version:1.5.2, server version:1.5.2,channel:[id: 0xc1c32e54, L:/192.168.8.1:52293 - R:/192.168.8.4:8099]
+20:56:56:025  INFO 16904 --- [timeoutChecker_2_1] i.s.core.rpc.netty.NettyPoolableFactory  : register success, cost 69 ms, version:1.5.2,role:RMROLE,channel:[id: 0x76377f78, L:/192.168.8.1:52294 - R:/192.168.8.4:8099]
+20:56:56:025  INFO 16904 --- [timeoutChecker_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : register success, cost 69 ms, version:1.5.2,role:TMROLE,channel:[id: 0xc1c32e54, L:/192.168.8.1:52293 - R:/192.168.8.4:8099]
+20:56:59:123  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-23] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@45022baa: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+20:56:59:125  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-24] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:56:59:246 ERROR 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-24] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+20:56:59:246  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:56:59:246  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-24] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:56:59:371  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:57:04:373  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-24] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@180a3591: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+20:57:04:374  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-25] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:57:04:379 ERROR 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-25] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+20:57:04:379  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-25] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:57:04:379  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:57:04:497  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:57:09:671  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-25] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@762fc5c3: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+20:57:09:672  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-26] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:57:09:794 ERROR 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-26] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+20:57:09:794  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:57:09:794  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-26] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:57:09:918  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:57:15:124  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-26] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@7d8dfde3: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+20:57:15:125  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-27] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:57:15:246 ERROR 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-27] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+20:57:15:247  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:57:15:247  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-27] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:57:15:371  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:57:20:531  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-27] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@7091ed38: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+20:57:20:533  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-28] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:57:20:542 ERROR 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-28] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+20:57:20:543  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-28] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:57:20:543  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:57:20:554  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:57:25:653  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-28] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@656eba18: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+20:57:25:654  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-29] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:57:25:776 ERROR 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-29] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+20:57:25:776  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-29] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:57:25:776  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:57:25:899  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:57:30:989  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-29] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@11abcde8: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+20:57:30:991  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-30] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:57:31:111 ERROR 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-30] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+20:57:31:111  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:57:31:111  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-30] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:57:31:116  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:57:36:274  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-30] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@31b71dc: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+20:57:36:276  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-31] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:57:36:397 ERROR 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-31] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+20:57:36:398  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:57:36:398  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-31] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:57:36:521  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:57:41:656  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-31] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@1ba5e774: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+20:57:41:657  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-32] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:57:41:780 ERROR 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-32] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+20:57:41:780  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-32] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:57:41:780  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:57:41:903  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:57:47:062  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-32] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@1a7aa3cb: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+20:57:47:063  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-33] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:57:47:185 ERROR 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-33] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+20:57:47:185  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:57:47:185  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-33] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:57:47:307  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:57:52:435  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-33] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@76f9e91c: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+20:57:52:436  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-34] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:57:52:572 ERROR 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-34] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+20:57:52:573  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:57:52:573  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-34] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:57:52:696  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:57:57:818  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-34] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@7d3d6f44: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+20:57:57:819  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-35] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:57:57:941 ERROR 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-35] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+20:57:57:941  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-35] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:57:57:941  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:57:58:064  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:58:03:142  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-35] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@7bc13891: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+20:58:03:144  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-36] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:58:03:265 ERROR 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-36] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+20:58:03:265  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:58:03:265  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-36] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:58:03:387  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:58:08:562  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-36] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@3be4ef7a: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+20:58:08:564  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-37] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:58:08:685 ERROR 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-37] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+20:58:08:685  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:58:08:685  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-37] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:58:08:809  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:58:13:999  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-37] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@3979b259: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+20:58:14:001  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-38] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:58:14:123 ERROR 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-38] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+20:58:14:123  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:58:14:124  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-38] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:58:14:248  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:58:19:395  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-38] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@c18f3c7: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+20:58:19:396  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-39] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:58:19:519 ERROR 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-39] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+20:58:19:519  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-39] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:58:19:519  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:58:19:642  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:58:24:763  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-39] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@78f3b060: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+20:58:24:764  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-40] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:58:24:887 ERROR 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-40] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+20:58:24:887  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:58:24:887  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-40] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:58:25:010  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:58:30:146  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-40] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@71ad8dc0: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+20:58:30:148  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-41] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:58:30:269 ERROR 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-41] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+20:58:30:269  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-41] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:58:30:269  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:58:30:392  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:58:35:552  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-41] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@185602a3: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+20:58:35:554  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-42] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:58:35:676 ERROR 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-42] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+20:58:35:676  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-42] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:58:35:676  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:58:35:799  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:58:40:931  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-42] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@724dcfea: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+20:58:40:932  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-43] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:58:41:055 ERROR 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-43] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+20:58:41:055  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:58:41:055  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-43] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:58:41:177  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:58:46:309  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-43] o.s.a.r.l.SimpleMessageListenerContainer : Restarting Consumer@2daef11f: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+20:58:46:310  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-44] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:58:46:431 ERROR 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-44] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+20:58:46:432  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-44] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:58:46:432  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:58:46:555  WARN 16904 --- [AMQP Connection 192.168.8.4:5672] c.r.c.impl.ForgivingExceptionHandler     : An unexpected connection driver error occurred (Exception message: Socket closed)
+20:58:50:166  WARN 16904 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Start destroying Publisher
+20:58:50:166  WARN 16904 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Start destroying common HttpClient
+20:58:50:166  WARN 16904 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Destruction of the end
+20:58:50:167  WARN 16904 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Destruction of the end
+20:58:50:175  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-45] o.s.a.r.l.SimpleMessageListenerContainer : Waiting for workers to finish.
+20:58:50:175  INFO 16904 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-45] o.s.a.r.l.SimpleMessageListenerContainer : Successfully waited for workers to finish.
+20:58:50:539  INFO 16904 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registering from Nacos Server now...
+20:58:50:543  INFO 16904 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registration finished.
+20:58:50:874  INFO 16904 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown rpc client, set status to shutdown
+20:58:50:874  INFO 16904 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown client event executor java.util.concurrent.ScheduledThreadPoolExecutor@1d3f7265[Running, pool size = 2, active threads = 2, queued tasks = 0, completed tasks = 0]
+20:58:50:874  INFO 16904 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Close current connection 1754312092884_192.168.8.1_52093
+20:58:50:876  INFO 16904 --- [nacos-grpc-client-executor-58] c.a.n.c.remote.client.grpc.GrpcClient    : [1754312092884_192.168.8.1_52093]Ignore complete event,isRunning:false,isAbandon=false
+20:58:50:876  INFO 16904 --- [SpringApplicationShutdownHook] c.a.n.c.remote.client.grpc.GrpcClient    : Shutdown grpc executor java.util.concurrent.ThreadPoolExecutor@1e40c056[Running, pool size = 5, active threads = 0, queued tasks = 0, completed tasks = 59]
+20:58:50:881  INFO 16904 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+20:58:50:915  INFO 16904 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+20:58:50:916  INFO 16904 --- [SpringApplicationShutdownHook] o.s.a.r.l.SimpleMessageListenerContainer : Shutdown ignored - container is already stopped
+20:58:50:922  INFO 16904 --- [NettyClientSelector_TMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : channel inactive: [id: 0xc1c32e54, L:/192.168.8.1:52293 ! R:/192.168.8.4:8099]
+20:58:50:922  INFO 16904 --- [NettyClientSelector_TMROLE_1_1] i.s.c.r.netty.NettyClientChannelManager  : return to pool, rm channel:[id: 0xc1c32e54, L:/192.168.8.1:52293 ! R:/192.168.8.4:8099]
+20:58:50:922  INFO 16904 --- [NettyClientSelector_TMROLE_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : channel valid false,channel:[id: 0xc1c32e54, L:/192.168.8.1:52293 ! R:/192.168.8.4:8099]
+20:58:50:922  INFO 16904 --- [NettyClientSelector_TMROLE_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : will destroy channel:[id: 0xc1c32e54, L:/192.168.8.1:52293 ! R:/192.168.8.4:8099]
+20:58:50:922  INFO 16904 --- [NettyClientSelector_TMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : ChannelHandlerContext(AbstractNettyRemotingClient$ClientHandler#0, [id: 0xc1c32e54, L:/192.168.8.1:52293 ! R:/192.168.8.4:8099]) will closed
+20:58:50:922  INFO 16904 --- [NettyClientSelector_TMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : ChannelHandlerContext(AbstractNettyRemotingClient$ClientHandler#0, [id: 0xc1c32e54, L:/192.168.8.1:52293 ! R:/192.168.8.4:8099]) will closed
+20:58:50:923  INFO 16904 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : channel inactive: [id: 0x76377f78, L:/192.168.8.1:52294 ! R:/192.168.8.4:8099]
+20:58:50:923  INFO 16904 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.netty.NettyClientChannelManager  : return to pool, rm channel:[id: 0x76377f78, L:/192.168.8.1:52294 ! R:/192.168.8.4:8099]
+20:58:50:923  INFO 16904 --- [NettyClientSelector_RMROLE_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : channel valid false,channel:[id: 0x76377f78, L:/192.168.8.1:52294 ! R:/192.168.8.4:8099]
+20:58:50:923  INFO 16904 --- [NettyClientSelector_RMROLE_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : will destroy channel:[id: 0x76377f78, L:/192.168.8.1:52294 ! R:/192.168.8.4:8099]
+20:58:50:923  INFO 16904 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : ChannelHandlerContext(AbstractNettyRemotingClient$ClientHandler#0, [id: 0x76377f78, L:/192.168.8.1:52294 ! R:/192.168.8.4:8099]) will closed
+20:58:50:923  INFO 16904 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : ChannelHandlerContext(AbstractNettyRemotingClient$ClientHandler#0, [id: 0x76377f78, L:/192.168.8.1:52294 ! R:/192.168.8.4:8099]) will closed
+20:59:03:164  INFO 23396 --- [main] com.hmall.order.OrderServiceApplication  : The following 1 profile is active: "local"
+20:59:04:405  INFO 23396 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=06e0e5d9-b0c5-377a-b7e6-893a6e12b07d
+20:59:04:490  INFO 23396 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataCoreAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataCoreAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+20:59:04:490  INFO 23396 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'springApplicationContextProvider' of type [io.seata.spring.boot.autoconfigure.provider.SpringApplicationContextProvider] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+20:59:04:491  INFO 23396 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+20:59:04:534  INFO 23396 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'failureHandler' of type [io.seata.tm.api.DefaultFailureHandlerImpl] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+20:59:04:539  INFO 23396 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.commons.config.CommonsConfigAutoConfiguration' of type [org.springframework.cloud.commons.config.CommonsConfigAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+20:59:04:542  INFO 23396 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+20:59:04:543  INFO 23396 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'loadBalancerClientsDefaultsMappingsProvider' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration$$Lambda$568/0x00000008405e1840] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+20:59:04:544  INFO 23396 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'defaultsBindHandlerAdvisor' of type [org.springframework.cloud.commons.config.DefaultsBindHandlerAdvisor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+20:59:04:550  INFO 23396 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'springCloudAlibabaConfiguration' of type [io.seata.spring.boot.autoconfigure.properties.SpringCloudAlibabaConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+20:59:04:555  INFO 23396 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'seataProperties' of type [io.seata.spring.boot.autoconfigure.properties.SeataProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+20:59:04:561  INFO 23396 --- [main] i.s.s.b.a.SeataAutoConfiguration         : Automatically configure Seata
+20:59:04:674  INFO 23396 --- [main] io.seata.config.ConfigurationFactory     : load Configuration from :Spring Configuration
+20:59:04:680  INFO 23396 --- [main] io.seata.config.ConfigurationFactory     : load Configuration from :Spring Configuration
+20:59:04:762  INFO 23396 --- [main] i.s.s.a.GlobalTransactionScanner         : Initializing Global Transaction Clients ... 
+20:59:04:852  INFO 23396 --- [main] i.s.core.rpc.netty.NettyClientBootstrap  : NettyClientBootstrap has started
+20:59:05:005  INFO 23396 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of 15734966-78b2-46c7-8e34-bbb53110e353
+20:59:05:006  INFO 23396 --- [main] com.alibaba.nacos.common.remote.client   : [15734966-78b2-46c7-8e34-bbb53110e353] RpcClient init label, labels = {module=naming, source=sdk}
+20:59:05:008  INFO 23396 --- [main] com.alibaba.nacos.common.remote.client   : [15734966-78b2-46c7-8e34-bbb53110e353] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+20:59:05:008  INFO 23396 --- [main] com.alibaba.nacos.common.remote.client   : [15734966-78b2-46c7-8e34-bbb53110e353] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+20:59:05:008  INFO 23396 --- [main] com.alibaba.nacos.common.remote.client   : [15734966-78b2-46c7-8e34-bbb53110e353] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+20:59:05:009  INFO 23396 --- [main] com.alibaba.nacos.common.remote.client   : [15734966-78b2-46c7-8e34-bbb53110e353] Try to connect to server on start up, server: {serverIp = '192.168.8.4', server main port = 8848}
+20:59:05:142  INFO 23396 --- [main] com.alibaba.nacos.common.remote.client   : [15734966-78b2-46c7-8e34-bbb53110e353] Success to connect to server [192.168.8.4:8848] on start up, connectionId = 1754312344308_192.168.8.1_52838
+20:59:05:142  INFO 23396 --- [main] com.alibaba.nacos.common.remote.client   : [15734966-78b2-46c7-8e34-bbb53110e353] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+20:59:05:142  INFO 23396 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [15734966-78b2-46c7-8e34-bbb53110e353] Notify connected event to listeners.
+20:59:05:142  INFO 23396 --- [main] com.alibaba.nacos.common.remote.client   : [15734966-78b2-46c7-8e34-bbb53110e353] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$474/0x00000008403a3440
+20:59:05:205  INFO 23396 --- [main] i.s.c.r.netty.NettyClientChannelManager  : will connect to 192.168.8.4:8099
+20:59:05:670  INFO 23396 --- [main] i.s.core.rpc.netty.NettyPoolableFactory  : NettyPool create channel to transactionRole:TMROLE,address:192.168.8.4:8099,msg:< RegisterTMRequest{applicationId='order-service', transactionServiceGroup='hmall'} >
+20:59:05:720  INFO 23396 --- [nacos-grpc-client-executor-5] com.alibaba.nacos.common.remote.client   : [15734966-78b2-46c7-8e34-bbb53110e353] Receive server push request, request = NotifySubscriberRequest, requestId = 27
+20:59:05:733  INFO 23396 --- [nacos-grpc-client-executor-5] com.alibaba.nacos.common.remote.client   : [15734966-78b2-46c7-8e34-bbb53110e353] Ack server push request, request = NotifySubscriberRequest, requestId = 27
+20:59:06:225  INFO 23396 --- [main] i.s.c.rpc.netty.TmNettyRemotingClient    : register TM success. client version:1.5.2, server version:1.5.2,channel:[id: 0x578e8b24, L:/192.168.8.1:52860 - R:/192.168.8.4:8099]
+20:59:06:229  INFO 23396 --- [main] i.s.core.rpc.netty.NettyPoolableFactory  : register success, cost 47 ms, version:1.5.2,role:TMROLE,channel:[id: 0x578e8b24, L:/192.168.8.1:52860 - R:/192.168.8.4:8099]
+20:59:06:229  INFO 23396 --- [main] i.s.s.a.GlobalTransactionScanner         : Transaction Manager Client is initialized. applicationId[order-service] txServiceGroup[hmall]
+20:59:06:237  INFO 23396 --- [main] io.seata.rm.datasource.AsyncWorker       : Async Commit Buffer Limit: 10000
+20:59:06:238  INFO 23396 --- [main] i.s.rm.datasource.xa.ResourceManagerXA   : ResourceManagerXA init ...
+20:59:06:243  INFO 23396 --- [main] i.s.core.rpc.netty.NettyClientBootstrap  : NettyClientBootstrap has started
+20:59:06:243  INFO 23396 --- [main] i.s.s.a.GlobalTransactionScanner         : Resource Manager is initialized. applicationId[order-service] txServiceGroup[hmall]
+20:59:06:243  INFO 23396 --- [main] i.s.s.a.GlobalTransactionScanner         : Global Transaction Clients are initialized. 
+20:59:06:245  INFO 23396 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataDataSourceAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataDataSourceAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+20:59:06:317  INFO 23396 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'com.alibaba.cloud.seata.feign.SeataFeignClientAutoConfiguration$FeignBeanPostProcessorConfiguration' of type [com.alibaba.cloud.seata.feign.SeataFeignClientAutoConfiguration$FeignBeanPostProcessorConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+20:59:06:320  INFO 23396 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'seataFeignObjectWrapper' of type [com.alibaba.cloud.seata.feign.SeataFeignObjectWrapper] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+20:59:06:323  INFO 23396 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+20:59:06:324  INFO 23396 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+20:59:06:326  INFO 23396 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'reactorDeferringLoadBalancerExchangeFilterFunction' of type [org.springframework.cloud.client.loadbalancer.reactive.DeferringLoadBalancerExchangeFilterFunction] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+20:59:06:549  INFO 23396 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8083 (http)
+20:59:06:557  INFO 23396 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+20:59:06:558  INFO 23396 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.75]
+20:59:06:712  INFO 23396 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+20:59:06:712  INFO 23396 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3528 ms
+20:59:06:932  INFO 23396 --- [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'item-service' URL not provided. Will try picking an instance via load-balancing.
+20:59:07:269  INFO 23396 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+20:59:07:509  INFO 23396 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+20:59:07:593  INFO 23396 --- [main] i.s.c.r.netty.NettyClientChannelManager  : will connect to 192.168.8.4:8099
+20:59:07:593  INFO 23396 --- [main] i.s.c.rpc.netty.RmNettyRemotingClient    : RM will register :jdbc:mysql://192.168.8.4:3306/hmall-order
+20:59:07:594  INFO 23396 --- [main] i.s.core.rpc.netty.NettyPoolableFactory  : NettyPool create channel to transactionRole:RMROLE,address:192.168.8.4:8099,msg:< RegisterRMRequest{resourceIds='jdbc:mysql://192.168.8.4:3306/hmall-order', applicationId='order-service', transactionServiceGroup='hmall'} >
+20:59:07:606  INFO 23396 --- [main] i.s.c.rpc.netty.RmNettyRemotingClient    : register RM success. client version:1.5.2, server version:1.5.2,channel:[id: 0x6d0b6e40, L:/192.168.8.1:52928 - R:/192.168.8.4:8099]
+20:59:07:606  INFO 23396 --- [main] i.s.core.rpc.netty.NettyPoolableFactory  : register success, cost 10 ms, version:1.5.2,role:RMROLE,channel:[id: 0x6d0b6e40, L:/192.168.8.1:52928 - R:/192.168.8.4:8099]
+20:59:08:676  INFO 23396 --- [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'cart-service' URL not provided. Will try picking an instance via load-balancing.
+20:59:10:547  INFO 23396 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+20:59:11:931  INFO 23396 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+20:59:11:971  INFO 23396 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+20:59:13:505  INFO 23396 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+20:59:13:645  INFO 23396 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of 20a49c93-f715-4dd0-88c6-df258e85f9a3
+20:59:13:645  INFO 23396 --- [main] com.alibaba.nacos.common.remote.client   : [20a49c93-f715-4dd0-88c6-df258e85f9a3] RpcClient init label, labels = {module=naming, source=sdk}
+20:59:13:646  INFO 23396 --- [main] com.alibaba.nacos.common.remote.client   : [20a49c93-f715-4dd0-88c6-df258e85f9a3] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+20:59:13:646  INFO 23396 --- [main] com.alibaba.nacos.common.remote.client   : [20a49c93-f715-4dd0-88c6-df258e85f9a3] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+20:59:13:646  INFO 23396 --- [main] com.alibaba.nacos.common.remote.client   : [20a49c93-f715-4dd0-88c6-df258e85f9a3] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+20:59:13:646  INFO 23396 --- [main] com.alibaba.nacos.common.remote.client   : [20a49c93-f715-4dd0-88c6-df258e85f9a3] Try to connect to server on start up, server: {serverIp = '192.168.8.4', server main port = 8848}
+20:59:13:768  INFO 23396 --- [main] com.alibaba.nacos.common.remote.client   : [20a49c93-f715-4dd0-88c6-df258e85f9a3] Success to connect to server [192.168.8.4:8848] on start up, connectionId = 1754312352943_192.168.8.1_53040
+20:59:13:768  INFO 23396 --- [main] com.alibaba.nacos.common.remote.client   : [20a49c93-f715-4dd0-88c6-df258e85f9a3] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+20:59:13:768  INFO 23396 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [20a49c93-f715-4dd0-88c6-df258e85f9a3] Notify connected event to listeners.
+20:59:13:768  INFO 23396 --- [main] com.alibaba.nacos.common.remote.client   : [20a49c93-f715-4dd0-88c6-df258e85f9a3] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$474/0x00000008403a3440
+20:59:13:795  INFO 23396 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8083 (http) with context path ''
+20:59:14:349  INFO 23396 --- [nacos-grpc-client-executor-4] com.alibaba.nacos.common.remote.client   : [20a49c93-f715-4dd0-88c6-df258e85f9a3] Receive server push request, request = NotifySubscriberRequest, requestId = 34
+20:59:14:358  INFO 23396 --- [nacos-grpc-client-executor-4] com.alibaba.nacos.common.remote.client   : [20a49c93-f715-4dd0-88c6-df258e85f9a3] Ack server push request, request = NotifySubscriberRequest, requestId = 34
+20:59:15:128  INFO 23396 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+20:59:15:136  INFO 23396 --- [main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP order-service 192.168.8.1:8083 register finished
+20:59:15:656  INFO 23396 --- [nacos-grpc-client-executor-7] com.alibaba.nacos.common.remote.client   : [20a49c93-f715-4dd0-88c6-df258e85f9a3] Receive server push request, request = NotifySubscriberRequest, requestId = 35
+20:59:15:670  INFO 23396 --- [nacos-grpc-client-executor-7] com.alibaba.nacos.common.remote.client   : [20a49c93-f715-4dd0-88c6-df258e85f9a3] Ack server push request, request = NotifySubscriberRequest, requestId = 35
+20:59:16:483  INFO 23396 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+20:59:16:484  INFO 23396 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
+20:59:16:487  INFO 23396 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+20:59:16:507  INFO 23396 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+20:59:16:616  INFO 23396 --- [main] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+20:59:16:645  INFO 23396 --- [main] o.s.a.r.c.CachingConnectionFactory       : Created new connection: rabbitConnectionFactory#19c578bf:0/SimpleConnection@5bbaaf17 [delegate=amqp://hmall@192.168.8.4:5672/hmall, localPort= 53077]
+20:59:16:705  INFO 23396 --- [main] com.hmall.order.OrderServiceApplication  : Started OrderServiceApplication in 19.787 seconds (JVM running for 20.971)
+20:59:16:710  INFO 23396 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=order-service, group=DEFAULT_GROUP
+20:59:16:710  INFO 23396 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=order-service-local.yaml, group=DEFAULT_GROUP
+20:59:16:711  INFO 23396 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=order-service.yaml, group=DEFAULT_GROUP
+20:59:29:853  INFO 23396 --- [rpcDispatch_RMROLE_1_1_32] i.s.c.r.p.client.RmUndoLogProcessor      : rm handle undo log process:UndoLogDeleteRequest{resourceId='jdbc:mysql://192.168.8.4:3306/hmall-order', saveDays=7, branchType=AT}
+21:00:07:425  INFO 23396 --- [http-nio-8083-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+21:00:07:425  INFO 23396 --- [http-nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+21:00:07:427  INFO 23396 --- [http-nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+21:00:07:477 DEBUG 23396 --- [http-nio-8083-exec-1] com.hmall.api.client.itemClient          : [itemClient#queryItemByIds] ---> GET http://item-service/items?ids=40305713537&ids=100000011113 HTTP/1.1
+21:00:07:477 DEBUG 23396 --- [http-nio-8083-exec-1] com.hmall.api.client.itemClient          : [itemClient#queryItemByIds] user-info: 1
+21:00:07:477 DEBUG 23396 --- [http-nio-8083-exec-1] com.hmall.api.client.itemClient          : [itemClient#queryItemByIds] ---> END HTTP (0-byte body)
+21:00:07:629 DEBUG 23396 --- [http-nio-8083-exec-1] com.hmall.api.client.itemClient          : [itemClient#queryItemByIds] <--- HTTP/1.1 200  (152ms)
+21:00:07:630 DEBUG 23396 --- [http-nio-8083-exec-1] com.hmall.api.client.itemClient          : [itemClient#queryItemByIds] connection: keep-alive
+21:00:07:630 DEBUG 23396 --- [http-nio-8083-exec-1] com.hmall.api.client.itemClient          : [itemClient#queryItemByIds] content-type: application/json
+21:00:07:630 DEBUG 23396 --- [http-nio-8083-exec-1] com.hmall.api.client.itemClient          : [itemClient#queryItemByIds] date: Mon, 04 Aug 2025 13:00:07 GMT
+21:00:07:630 DEBUG 23396 --- [http-nio-8083-exec-1] com.hmall.api.client.itemClient          : [itemClient#queryItemByIds] keep-alive: timeout=60
+21:00:07:630 DEBUG 23396 --- [http-nio-8083-exec-1] com.hmall.api.client.itemClient          : [itemClient#queryItemByIds] transfer-encoding: chunked
+21:00:07:630 DEBUG 23396 --- [http-nio-8083-exec-1] com.hmall.api.client.itemClient          : [itemClient#queryItemByIds] 
+21:00:07:631 DEBUG 23396 --- [http-nio-8083-exec-1] com.hmall.api.client.itemClient          : [itemClient#queryItemByIds] [{"id":"40305713537","name":"【官方正品 品牌直营】奥古狮登小白鞋女秋季透气2018新款百搭韩版休闲鞋运动鞋女鞋厚底板鞋女 浅蓝【厚底】 41","price":35400,"stock":10000,"image":"https://m.360buyimg.com/mobilecms/s720x720_jfs/t1/14147/34/2890/275451/5c225484Ebd346404/e61513be4639ee2e.jpg!q70.jpg.webp","category":"休闲鞋","brand":"奥古狮登","spec":"{\"颜色\": \"金色\", \"尺码\": \"41\"}","sold":0,"commentCount":0,"isAD":false,"status":1},{"id":"100000011113","name":"莎米特SUMMIT拉杆箱22英寸PC材质万向轮旅行箱行李箱PC154T4A可扩容 法拉利红","price":78900,"stock":9996,"image":"https://m.360buyimg.com/mobilecms/s720x720_jfs/t1/25363/12/2929/274060/5c21df3aE1789bda7/030af31afd116ae0.jpg!q70.jpg.webp","category":"拉杆箱","brand":"莎米特","spec":"{\"颜色\": \"红色\"}","sold":435,"commentCount":334434,"isAD":false,"status":1}]
+21:00:07:631 DEBUG 23396 --- [http-nio-8083-exec-1] com.hmall.api.client.itemClient          : [itemClient#queryItemByIds] <--- END HTTP (916-byte body)
+21:00:07:663 DEBUG 23396 --- [http-nio-8083-exec-1] c.hmall.order.mapper.OrderMapper.insert  : ==>  Preparing: INSERT INTO `order` ( id, total_fee, payment_type, user_id, status ) VALUES ( ?, ?, ?, ?, ? )
+21:00:07:668 DEBUG 23396 --- [http-nio-8083-exec-1] c.hmall.order.mapper.OrderMapper.insert  : ==> Parameters: 1952353859145953282(Long), 114300(Integer), 3(Integer), 1(Long), 1(Integer)
+21:00:07:672 DEBUG 23396 --- [http-nio-8083-exec-1] c.hmall.order.mapper.OrderMapper.insert  : <==    Updates: 1
+21:00:07:678 DEBUG 23396 --- [http-nio-8083-exec-1] c.h.o.mapper.OrderDetailMapper.insert    : ==>  Preparing: INSERT INTO order_detail ( order_id, item_id, num, name, spec, price, image ) VALUES ( ?, ?, ?, ?, ?, ?, ? )
+21:00:07:679 DEBUG 23396 --- [http-nio-8083-exec-1] c.h.o.mapper.OrderDetailMapper.insert    : ==> Parameters: 1952353859145953282(Long), 40305713537(Long), 1(Integer), 【官方正品 品牌直营】奥古狮登小白鞋女秋季透气2018新款百搭韩版休闲鞋运动鞋女鞋厚底板鞋女 浅蓝【厚底】 41(String), {"颜色": "金色", "尺码": "41"}(String), 35400(Integer), https://m.360buyimg.com/mobilecms/s720x720_jfs/t1/14147/34/2890/275451/5c225484Ebd346404/e61513be4639ee2e.jpg!q70.jpg.webp(String)
+21:00:07:680 DEBUG 23396 --- [http-nio-8083-exec-1] c.h.o.mapper.OrderDetailMapper.insert    : ==> Parameters: 1952353859145953282(Long), 100000011113(Long), 1(Integer), 莎米特SUMMIT拉杆箱22英寸PC材质万向轮旅行箱行李箱PC154T4A可扩容 法拉利红(String), {"颜色": "红色"}(String), 78900(Integer), https://m.360buyimg.com/mobilecms/s720x720_jfs/t1/25363/12/2929/274060/5c21df3aE1789bda7/030af31afd116ae0.jpg!q70.jpg.webp(String)
+21:00:07:687 DEBUG 23396 --- [http-nio-8083-exec-1] com.hmall.api.client.CartClient          : [CartClient#removeByItemIds] ---> DELETE http://cart-service/carts?ids=40305713537&ids=100000011113 HTTP/1.1
+21:00:07:687 DEBUG 23396 --- [http-nio-8083-exec-1] com.hmall.api.client.CartClient          : [CartClient#removeByItemIds] user-info: 1
+21:00:07:687 DEBUG 23396 --- [http-nio-8083-exec-1] com.hmall.api.client.CartClient          : [CartClient#removeByItemIds] ---> END HTTP (0-byte body)
+21:00:07:727 DEBUG 23396 --- [http-nio-8083-exec-1] com.hmall.api.client.CartClient          : [CartClient#removeByItemIds] <--- HTTP/1.1 200  (40ms)
+21:00:07:727 DEBUG 23396 --- [http-nio-8083-exec-1] com.hmall.api.client.CartClient          : [CartClient#removeByItemIds] connection: keep-alive
+21:00:07:727 DEBUG 23396 --- [http-nio-8083-exec-1] com.hmall.api.client.CartClient          : [CartClient#removeByItemIds] content-length: 0
+21:00:07:727 DEBUG 23396 --- [http-nio-8083-exec-1] com.hmall.api.client.CartClient          : [CartClient#removeByItemIds] date: Mon, 04 Aug 2025 13:00:07 GMT
+21:00:07:727 DEBUG 23396 --- [http-nio-8083-exec-1] com.hmall.api.client.CartClient          : [CartClient#removeByItemIds] keep-alive: timeout=60
+21:00:07:727 DEBUG 23396 --- [http-nio-8083-exec-1] com.hmall.api.client.CartClient          : [CartClient#removeByItemIds] <--- END HTTP (0-byte body)
+21:00:07:735 DEBUG 23396 --- [http-nio-8083-exec-1] com.hmall.api.client.itemClient          : [itemClient#deductStock] ---> PUT http://item-service/items/stock/deduct HTTP/1.1
+21:00:07:735 DEBUG 23396 --- [http-nio-8083-exec-1] com.hmall.api.client.itemClient          : [itemClient#deductStock] Content-Length: 68
+21:00:07:735 DEBUG 23396 --- [http-nio-8083-exec-1] com.hmall.api.client.itemClient          : [itemClient#deductStock] Content-Type: application/json
+21:00:07:735 DEBUG 23396 --- [http-nio-8083-exec-1] com.hmall.api.client.itemClient          : [itemClient#deductStock] user-info: 1
+21:00:07:735 DEBUG 23396 --- [http-nio-8083-exec-1] com.hmall.api.client.itemClient          : [itemClient#deductStock] 
+21:00:07:735 DEBUG 23396 --- [http-nio-8083-exec-1] com.hmall.api.client.itemClient          : [itemClient#deductStock] [{"itemId":"40305713537","num":1},{"itemId":"100000011113","num":1}]
+21:00:07:735 DEBUG 23396 --- [http-nio-8083-exec-1] com.hmall.api.client.itemClient          : [itemClient#deductStock] ---> END HTTP (68-byte body)
+21:00:07:750 DEBUG 23396 --- [http-nio-8083-exec-1] com.hmall.api.client.itemClient          : [itemClient#deductStock] <--- HTTP/1.1 200  (15ms)
+21:00:07:750 DEBUG 23396 --- [http-nio-8083-exec-1] com.hmall.api.client.itemClient          : [itemClient#deductStock] connection: keep-alive
+21:00:07:750 DEBUG 23396 --- [http-nio-8083-exec-1] com.hmall.api.client.itemClient          : [itemClient#deductStock] content-length: 0
+21:00:07:750 DEBUG 23396 --- [http-nio-8083-exec-1] com.hmall.api.client.itemClient          : [itemClient#deductStock] date: Mon, 04 Aug 2025 13:00:07 GMT
+21:00:07:750 DEBUG 23396 --- [http-nio-8083-exec-1] com.hmall.api.client.itemClient          : [itemClient#deductStock] keep-alive: timeout=60
+21:00:07:750 DEBUG 23396 --- [http-nio-8083-exec-1] com.hmall.api.client.itemClient          : [itemClient#deductStock] <--- END HTTP (0-byte body)
+21:00:07:917 DEBUG 23396 --- [http-nio-8083-exec-2] c.h.order.mapper.OrderMapper.selectById  : ==>  Preparing: SELECT id,total_fee,payment_type,user_id,status,create_time,pay_time,consign_time,end_time,close_time,comment_time,update_time FROM `order` WHERE id=?
+21:00:07:917 DEBUG 23396 --- [http-nio-8083-exec-2] c.h.order.mapper.OrderMapper.selectById  : ==> Parameters: 1952353859145953282(Long)
+21:00:07:925 DEBUG 23396 --- [http-nio-8083-exec-2] c.h.order.mapper.OrderMapper.selectById  : <==      Total: 1
+21:00:08:157  INFO 23396 --- [nacos-grpc-client-executor-20] com.alibaba.nacos.common.remote.client   : [20a49c93-f715-4dd0-88c6-df258e85f9a3] Receive server push request, request = NotifySubscriberRequest, requestId = 45
+21:00:08:157  INFO 23396 --- [nacos-grpc-client-executor-20] com.alibaba.nacos.common.remote.client   : [20a49c93-f715-4dd0-88c6-df258e85f9a3] Ack server push request, request = NotifySubscriberRequest, requestId = 45
+21:00:08:257  INFO 23396 --- [nacos-grpc-client-executor-21] com.alibaba.nacos.common.remote.client   : [20a49c93-f715-4dd0-88c6-df258e85f9a3] Receive server push request, request = NotifySubscriberRequest, requestId = 46
+21:00:08:257  INFO 23396 --- [nacos-grpc-client-executor-21] com.alibaba.nacos.common.remote.client   : [20a49c93-f715-4dd0-88c6-df258e85f9a3] Ack server push request, request = NotifySubscriberRequest, requestId = 46
+21:02:59:430  WARN 23396 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Start destroying common HttpClient
+21:02:59:430  WARN 23396 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Start destroying Publisher
+21:02:59:430  WARN 23396 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Destruction of the end
+21:02:59:430  WARN 23396 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Destruction of the end
+21:02:59:437  INFO 23396 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] o.s.a.r.l.SimpleMessageListenerContainer : Waiting for workers to finish.
+21:02:59:782  INFO 23396 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] o.s.a.r.l.SimpleMessageListenerContainer : Successfully waited for workers to finish.
+21:03:00:039  INFO 23396 --- [SpringContextShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registering from Nacos Server now...
+21:03:00:042  INFO 23396 --- [SpringContextShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registration finished.
+21:03:00:362  INFO 23396 --- [SpringContextShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown rpc client, set status to shutdown
+21:03:00:362  INFO 23396 --- [SpringContextShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown client event executor java.util.concurrent.ScheduledThreadPoolExecutor@6ddaa9b[Running, pool size = 2, active threads = 2, queued tasks = 0, completed tasks = 0]
+21:03:00:362  INFO 23396 --- [SpringContextShutdownHook] com.alibaba.nacos.common.remote.client   : Close current connection 1754312352943_192.168.8.1_53040
+21:03:00:364  INFO 23396 --- [nacos-grpc-client-executor-63] c.a.n.c.remote.client.grpc.GrpcClient    : [1754312352943_192.168.8.1_53040]Ignore complete event,isRunning:false,isAbandon=false
+21:03:00:370  INFO 23396 --- [SpringContextShutdownHook] c.a.n.c.remote.client.grpc.GrpcClient    : Shutdown grpc executor java.util.concurrent.ThreadPoolExecutor@7f9e089f[Running, pool size = 5, active threads = 0, queued tasks = 0, completed tasks = 64]
+21:03:00:376  INFO 23396 --- [SpringContextShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+21:03:00:392  INFO 23396 --- [SpringContextShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+21:03:00:395  INFO 23396 --- [SpringContextShutdownHook] o.s.a.r.l.SimpleMessageListenerContainer : Shutdown ignored - container is already stopped
+21:03:00:400  INFO 23396 --- [NettyClientSelector_TMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : channel inactive: [id: 0x578e8b24, L:/192.168.8.1:52860 ! R:/192.168.8.4:8099]
+21:03:00:400  INFO 23396 --- [NettyClientSelector_TMROLE_1_1] i.s.c.r.netty.NettyClientChannelManager  : return to pool, rm channel:[id: 0x578e8b24, L:/192.168.8.1:52860 ! R:/192.168.8.4:8099]
+21:03:00:400  INFO 23396 --- [NettyClientSelector_TMROLE_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : channel valid false,channel:[id: 0x578e8b24, L:/192.168.8.1:52860 ! R:/192.168.8.4:8099]
+21:03:00:401  INFO 23396 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : channel inactive: [id: 0x6d0b6e40, L:/192.168.8.1:52928 ! R:/192.168.8.4:8099]
+21:03:00:401  INFO 23396 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.netty.NettyClientChannelManager  : return to pool, rm channel:[id: 0x6d0b6e40, L:/192.168.8.1:52928 ! R:/192.168.8.4:8099]
+21:03:00:401  INFO 23396 --- [NettyClientSelector_TMROLE_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : will destroy channel:[id: 0x578e8b24, L:/192.168.8.1:52860 ! R:/192.168.8.4:8099]
+21:03:00:401  INFO 23396 --- [NettyClientSelector_RMROLE_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : channel valid false,channel:[id: 0x6d0b6e40, L:/192.168.8.1:52928 ! R:/192.168.8.4:8099]
+21:03:00:402  INFO 23396 --- [NettyClientSelector_RMROLE_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : will destroy channel:[id: 0x6d0b6e40, L:/192.168.8.1:52928 ! R:/192.168.8.4:8099]
+21:03:00:402  INFO 23396 --- [NettyClientSelector_TMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : ChannelHandlerContext(AbstractNettyRemotingClient$ClientHandler#0, [id: 0x578e8b24, L:/192.168.8.1:52860 ! R:/192.168.8.4:8099]) will closed
+21:03:00:402  INFO 23396 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : ChannelHandlerContext(AbstractNettyRemotingClient$ClientHandler#0, [id: 0x6d0b6e40, L:/192.168.8.1:52928 ! R:/192.168.8.4:8099]) will closed
+21:03:00:402  INFO 23396 --- [NettyClientSelector_TMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : ChannelHandlerContext(AbstractNettyRemotingClient$ClientHandler#0, [id: 0x578e8b24, L:/192.168.8.1:52860 ! R:/192.168.8.4:8099]) will closed
+21:03:00:402  INFO 23396 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : ChannelHandlerContext(AbstractNettyRemotingClient$ClientHandler#0, [id: 0x6d0b6e40, L:/192.168.8.1:52928 ! R:/192.168.8.4:8099]) will closed
+21:03:09:530  INFO 8528 --- [main] com.hmall.order.OrderServiceApplication  : The following 1 profile is active: "local"
+21:03:10:304  INFO 8528 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=06e0e5d9-b0c5-377a-b7e6-893a6e12b07d
+21:03:10:356  INFO 8528 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataCoreAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataCoreAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+21:03:10:356  INFO 8528 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'springApplicationContextProvider' of type [io.seata.spring.boot.autoconfigure.provider.SpringApplicationContextProvider] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+21:03:10:357  INFO 8528 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+21:03:10:380  INFO 8528 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'failureHandler' of type [io.seata.tm.api.DefaultFailureHandlerImpl] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+21:03:10:383  INFO 8528 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.commons.config.CommonsConfigAutoConfiguration' of type [org.springframework.cloud.commons.config.CommonsConfigAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+21:03:10:384  INFO 8528 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+21:03:10:384  INFO 8528 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'loadBalancerClientsDefaultsMappingsProvider' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration$$Lambda$568/0x00000008405ec840] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+21:03:10:385  INFO 8528 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'defaultsBindHandlerAdvisor' of type [org.springframework.cloud.commons.config.DefaultsBindHandlerAdvisor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+21:03:10:387  INFO 8528 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'springCloudAlibabaConfiguration' of type [io.seata.spring.boot.autoconfigure.properties.SpringCloudAlibabaConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+21:03:10:389  INFO 8528 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'seataProperties' of type [io.seata.spring.boot.autoconfigure.properties.SeataProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+21:03:10:391  INFO 8528 --- [main] i.s.s.b.a.SeataAutoConfiguration         : Automatically configure Seata
+21:03:10:434  INFO 8528 --- [main] io.seata.config.ConfigurationFactory     : load Configuration from :Spring Configuration
+21:03:10:438  INFO 8528 --- [main] io.seata.config.ConfigurationFactory     : load Configuration from :Spring Configuration
+21:03:10:484  INFO 8528 --- [main] i.s.s.a.GlobalTransactionScanner         : Initializing Global Transaction Clients ... 
+21:03:10:538  INFO 8528 --- [main] i.s.core.rpc.netty.NettyClientBootstrap  : NettyClientBootstrap has started
+21:03:10:650  INFO 8528 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of 0746d67f-512a-432f-9c51-cfeb2cedead7
+21:03:10:651  INFO 8528 --- [main] com.alibaba.nacos.common.remote.client   : [0746d67f-512a-432f-9c51-cfeb2cedead7] RpcClient init label, labels = {module=naming, source=sdk}
+21:03:10:652  INFO 8528 --- [main] com.alibaba.nacos.common.remote.client   : [0746d67f-512a-432f-9c51-cfeb2cedead7] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+21:03:10:652  INFO 8528 --- [main] com.alibaba.nacos.common.remote.client   : [0746d67f-512a-432f-9c51-cfeb2cedead7] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+21:03:10:652  INFO 8528 --- [main] com.alibaba.nacos.common.remote.client   : [0746d67f-512a-432f-9c51-cfeb2cedead7] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+21:03:10:653  INFO 8528 --- [main] com.alibaba.nacos.common.remote.client   : [0746d67f-512a-432f-9c51-cfeb2cedead7] Try to connect to server on start up, server: {serverIp = '192.168.8.4', server main port = 8848}
+21:03:10:784  INFO 8528 --- [main] com.alibaba.nacos.common.remote.client   : [0746d67f-512a-432f-9c51-cfeb2cedead7] Success to connect to server [192.168.8.4:8848] on start up, connectionId = 1754312589951_192.168.8.1_53491
+21:03:10:784  INFO 8528 --- [main] com.alibaba.nacos.common.remote.client   : [0746d67f-512a-432f-9c51-cfeb2cedead7] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+21:03:10:784  INFO 8528 --- [main] com.alibaba.nacos.common.remote.client   : [0746d67f-512a-432f-9c51-cfeb2cedead7] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$474/0x00000008403a3440
+21:03:10:784  INFO 8528 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [0746d67f-512a-432f-9c51-cfeb2cedead7] Notify connected event to listeners.
+21:03:10:824  INFO 8528 --- [main] i.s.c.r.netty.NettyClientChannelManager  : will connect to 192.168.8.4:8099
+21:03:11:048  INFO 8528 --- [main] i.s.core.rpc.netty.NettyPoolableFactory  : NettyPool create channel to transactionRole:TMROLE,address:192.168.8.4:8099,msg:< RegisterTMRequest{applicationId='order-service', transactionServiceGroup='hmall'} >
+21:03:11:320  INFO 8528 --- [nacos-grpc-client-executor-5] com.alibaba.nacos.common.remote.client   : [0746d67f-512a-432f-9c51-cfeb2cedead7] Receive server push request, request = NotifySubscriberRequest, requestId = 60
+21:03:11:329  INFO 8528 --- [nacos-grpc-client-executor-5] com.alibaba.nacos.common.remote.client   : [0746d67f-512a-432f-9c51-cfeb2cedead7] Ack server push request, request = NotifySubscriberRequest, requestId = 60
+21:03:11:370  INFO 8528 --- [main] i.s.c.rpc.netty.TmNettyRemotingClient    : register TM success. client version:1.5.2, server version:1.5.2,channel:[id: 0xf84b790d, L:/192.168.8.1:53492 - R:/192.168.8.4:8099]
+21:03:11:374  INFO 8528 --- [main] i.s.core.rpc.netty.NettyPoolableFactory  : register success, cost 54 ms, version:1.5.2,role:TMROLE,channel:[id: 0xf84b790d, L:/192.168.8.1:53492 - R:/192.168.8.4:8099]
+21:03:11:375  INFO 8528 --- [main] i.s.s.a.GlobalTransactionScanner         : Transaction Manager Client is initialized. applicationId[order-service] txServiceGroup[hmall]
+21:03:11:382  INFO 8528 --- [main] io.seata.rm.datasource.AsyncWorker       : Async Commit Buffer Limit: 10000
+21:03:11:382  INFO 8528 --- [main] i.s.rm.datasource.xa.ResourceManagerXA   : ResourceManagerXA init ...
+21:03:11:387  INFO 8528 --- [main] i.s.core.rpc.netty.NettyClientBootstrap  : NettyClientBootstrap has started
+21:03:11:387  INFO 8528 --- [main] i.s.s.a.GlobalTransactionScanner         : Resource Manager is initialized. applicationId[order-service] txServiceGroup[hmall]
+21:03:11:388  INFO 8528 --- [main] i.s.s.a.GlobalTransactionScanner         : Global Transaction Clients are initialized. 
+21:03:11:389  INFO 8528 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'io.seata.spring.boot.autoconfigure.SeataDataSourceAutoConfiguration' of type [io.seata.spring.boot.autoconfigure.SeataDataSourceAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+21:03:11:447  INFO 8528 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'com.alibaba.cloud.seata.feign.SeataFeignClientAutoConfiguration$FeignBeanPostProcessorConfiguration' of type [com.alibaba.cloud.seata.feign.SeataFeignClientAutoConfiguration$FeignBeanPostProcessorConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+21:03:11:448  INFO 8528 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'seataFeignObjectWrapper' of type [com.alibaba.cloud.seata.feign.SeataFeignObjectWrapper] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+21:03:11:451  INFO 8528 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+21:03:11:452  INFO 8528 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+21:03:11:453  INFO 8528 --- [main] trationDelegate$BeanPostProcessorChecker : Bean 'reactorDeferringLoadBalancerExchangeFilterFunction' of type [org.springframework.cloud.client.loadbalancer.reactive.DeferringLoadBalancerExchangeFilterFunction] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+21:03:11:619  INFO 8528 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8083 (http)
+21:03:11:626  INFO 8528 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+21:03:11:626  INFO 8528 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.75]
+21:03:11:748  INFO 8528 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+21:03:11:749  INFO 8528 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2205 ms
+21:03:11:902  INFO 8528 --- [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'item-service' URL not provided. Will try picking an instance via load-balancing.
+21:03:12:176  INFO 8528 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+21:03:12:329  INFO 8528 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+21:03:12:391  INFO 8528 --- [main] i.s.c.r.netty.NettyClientChannelManager  : will connect to 192.168.8.4:8099
+21:03:12:392  INFO 8528 --- [main] i.s.c.rpc.netty.RmNettyRemotingClient    : RM will register :jdbc:mysql://192.168.8.4:3306/hmall-order
+21:03:12:393  INFO 8528 --- [main] i.s.core.rpc.netty.NettyPoolableFactory  : NettyPool create channel to transactionRole:RMROLE,address:192.168.8.4:8099,msg:< RegisterRMRequest{resourceIds='jdbc:mysql://192.168.8.4:3306/hmall-order', applicationId='order-service', transactionServiceGroup='hmall'} >
+21:03:12:400  INFO 8528 --- [main] i.s.c.rpc.netty.RmNettyRemotingClient    : register RM success. client version:1.5.2, server version:1.5.2,channel:[id: 0xb381afae, L:/192.168.8.1:53496 - R:/192.168.8.4:8099]
+21:03:12:400  INFO 8528 --- [main] i.s.core.rpc.netty.NettyPoolableFactory  : register success, cost 5 ms, version:1.5.2,role:RMROLE,channel:[id: 0xb381afae, L:/192.168.8.1:53496 - R:/192.168.8.4:8099]
+21:03:13:272  INFO 8528 --- [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'cart-service' URL not provided. Will try picking an instance via load-balancing.
+21:03:15:001  INFO 8528 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+21:03:16:308  INFO 8528 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+21:03:16:340  INFO 8528 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+21:03:17:755  INFO 8528 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+21:03:17:883  INFO 8528 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of 761730af-7582-4ff1-aa46-e5d5448e8e58
+21:03:17:883  INFO 8528 --- [main] com.alibaba.nacos.common.remote.client   : [761730af-7582-4ff1-aa46-e5d5448e8e58] RpcClient init label, labels = {module=naming, source=sdk}
+21:03:17:884  INFO 8528 --- [main] com.alibaba.nacos.common.remote.client   : [761730af-7582-4ff1-aa46-e5d5448e8e58] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+21:03:17:884  INFO 8528 --- [main] com.alibaba.nacos.common.remote.client   : [761730af-7582-4ff1-aa46-e5d5448e8e58] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+21:03:17:884  INFO 8528 --- [main] com.alibaba.nacos.common.remote.client   : [761730af-7582-4ff1-aa46-e5d5448e8e58] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+21:03:17:884  INFO 8528 --- [main] com.alibaba.nacos.common.remote.client   : [761730af-7582-4ff1-aa46-e5d5448e8e58] Try to connect to server on start up, server: {serverIp = '192.168.8.4', server main port = 8848}
+21:03:18:004  INFO 8528 --- [main] com.alibaba.nacos.common.remote.client   : [761730af-7582-4ff1-aa46-e5d5448e8e58] Success to connect to server [192.168.8.4:8848] on start up, connectionId = 1754312597181_192.168.8.1_53512
+21:03:18:004  INFO 8528 --- [main] com.alibaba.nacos.common.remote.client   : [761730af-7582-4ff1-aa46-e5d5448e8e58] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+21:03:18:004  INFO 8528 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [761730af-7582-4ff1-aa46-e5d5448e8e58] Notify connected event to listeners.
+21:03:18:004  INFO 8528 --- [main] com.alibaba.nacos.common.remote.client   : [761730af-7582-4ff1-aa46-e5d5448e8e58] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$474/0x00000008403a3440
+21:03:18:026  INFO 8528 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8083 (http) with context path ''
+21:03:18:547  INFO 8528 --- [nacos-grpc-client-executor-4] com.alibaba.nacos.common.remote.client   : [761730af-7582-4ff1-aa46-e5d5448e8e58] Receive server push request, request = NotifySubscriberRequest, requestId = 64
+21:03:18:557  INFO 8528 --- [nacos-grpc-client-executor-4] com.alibaba.nacos.common.remote.client   : [761730af-7582-4ff1-aa46-e5d5448e8e58] Ack server push request, request = NotifySubscriberRequest, requestId = 64
+21:03:19:316  INFO 8528 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+21:03:19:322  INFO 8528 --- [main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP order-service 192.168.8.1:8083 register finished
+21:03:19:856  INFO 8528 --- [nacos-grpc-client-executor-7] com.alibaba.nacos.common.remote.client   : [761730af-7582-4ff1-aa46-e5d5448e8e58] Receive server push request, request = NotifySubscriberRequest, requestId = 66
+21:03:19:863  INFO 8528 --- [nacos-grpc-client-executor-7] com.alibaba.nacos.common.remote.client   : [761730af-7582-4ff1-aa46-e5d5448e8e58] Ack server push request, request = NotifySubscriberRequest, requestId = 66
+21:03:20:609  INFO 8528 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+21:03:20:610  INFO 8528 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
+21:03:20:612  INFO 8528 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+21:03:20:628  INFO 8528 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+21:03:20:688  INFO 8528 --- [main] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [192.168.8.4:5672]
+21:03:20:707  INFO 8528 --- [main] o.s.a.r.c.CachingConnectionFactory       : Created new connection: rabbitConnectionFactory#20c55658:0/SimpleConnection@329cef32 [delegate=amqp://hmall@192.168.8.4:5672/hmall, localPort= 53519]
+21:03:20:756  INFO 8528 --- [main] com.hmall.order.OrderServiceApplication  : Started OrderServiceApplication in 16.07 seconds (JVM running for 16.97)
+21:03:20:761  INFO 8528 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=order-service, group=DEFAULT_GROUP
+21:03:20:762  INFO 8528 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=order-service-local.yaml, group=DEFAULT_GROUP
+21:03:20:762  INFO 8528 --- [main] c.a.c.n.refresh.NacosContextRefresher    : [Nacos Config] Listening config: dataId=order-service.yaml, group=DEFAULT_GROUP
+21:03:53:947  INFO 8528 --- [NettyClientSelector_TMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : channel [id: 0xf84b790d, L:/192.168.8.1:53492 - R:/192.168.8.4:8099] read idle.
+21:03:53:947  INFO 8528 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : channel [id: 0xb381afae, L:/192.168.8.1:53496 - R:/192.168.8.4:8099] read idle.
+21:03:53:947  INFO 8528 --- [NettyClientSelector_TMROLE_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : will destroy channel:[id: 0xf84b790d, L:/192.168.8.1:53492 - R:/192.168.8.4:8099]
+21:03:53:947  INFO 8528 --- [NettyClientSelector_RMROLE_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : will destroy channel:[id: 0xb381afae, L:/192.168.8.1:53496 - R:/192.168.8.4:8099]
+21:03:53:948  INFO 8528 --- [NettyClientSelector_TMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : ChannelHandlerContext(AbstractNettyRemotingClient$ClientHandler#0, [id: 0xf84b790d, L:/192.168.8.1:53492 - R:/192.168.8.4:8099]) will closed
+21:03:53:948  INFO 8528 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : ChannelHandlerContext(AbstractNettyRemotingClient$ClientHandler#0, [id: 0xb381afae, L:/192.168.8.1:53496 - R:/192.168.8.4:8099]) will closed
+21:03:53:949  INFO 8528 --- [NettyClientSelector_TMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : ChannelHandlerContext(AbstractNettyRemotingClient$ClientHandler#0, [id: 0xf84b790d, L:/192.168.8.1:53492 ! R:/192.168.8.4:8099]) will closed
+21:03:53:949  INFO 8528 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : ChannelHandlerContext(AbstractNettyRemotingClient$ClientHandler#0, [id: 0xb381afae, L:/192.168.8.1:53496 ! R:/192.168.8.4:8099]) will closed
+21:03:53:950  INFO 8528 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.netty.NettyClientChannelManager  : return to pool, rm channel:[id: 0xb381afae, L:/192.168.8.1:53496 ! R:/192.168.8.4:8099]
+21:03:53:950  INFO 8528 --- [NettyClientSelector_RMROLE_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : channel valid false,channel:[id: 0xb381afae, L:/192.168.8.1:53496 ! R:/192.168.8.4:8099]
+21:03:53:950  INFO 8528 --- [NettyClientSelector_TMROLE_1_1] i.s.c.r.netty.NettyClientChannelManager  : return to pool, rm channel:[id: 0xf84b790d, L:/192.168.8.1:53492 ! R:/192.168.8.4:8099]
+21:03:53:950  INFO 8528 --- [NettyClientSelector_TMROLE_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : channel valid false,channel:[id: 0xf84b790d, L:/192.168.8.1:53492 ! R:/192.168.8.4:8099]
+21:03:53:950  INFO 8528 --- [NettyClientSelector_TMROLE_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : will destroy channel:[id: 0xf84b790d, L:/192.168.8.1:53492 ! R:/192.168.8.4:8099]
+21:03:53:950  INFO 8528 --- [NettyClientSelector_RMROLE_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : will destroy channel:[id: 0xb381afae, L:/192.168.8.1:53496 ! R:/192.168.8.4:8099]
+21:03:53:950  INFO 8528 --- [NettyClientSelector_TMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : ChannelHandlerContext(AbstractNettyRemotingClient$ClientHandler#0, [id: 0xf84b790d, L:/192.168.8.1:53492 ! R:/192.168.8.4:8099]) will closed
+21:03:53:950  INFO 8528 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : ChannelHandlerContext(AbstractNettyRemotingClient$ClientHandler#0, [id: 0xb381afae, L:/192.168.8.1:53496 ! R:/192.168.8.4:8099]) will closed
+21:03:53:950  INFO 8528 --- [NettyClientSelector_TMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : ChannelHandlerContext(AbstractNettyRemotingClient$ClientHandler#0, [id: 0xf84b790d, L:/192.168.8.1:53492 ! R:/192.168.8.4:8099]) will closed
+21:03:53:950  INFO 8528 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : ChannelHandlerContext(AbstractNettyRemotingClient$ClientHandler#0, [id: 0xb381afae, L:/192.168.8.1:53496 ! R:/192.168.8.4:8099]) will closed
+21:03:53:950  INFO 8528 --- [NettyClientSelector_TMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : channel inactive: [id: 0xf84b790d, L:/192.168.8.1:53492 ! R:/192.168.8.4:8099]
+21:03:53:950  INFO 8528 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : channel inactive: [id: 0xb381afae, L:/192.168.8.1:53496 ! R:/192.168.8.4:8099]
+21:03:53:950  INFO 8528 --- [NettyClientSelector_TMROLE_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : channel valid false,channel:[id: 0xf84b790d, L:/192.168.8.1:53492 ! R:/192.168.8.4:8099]
+21:03:53:950  INFO 8528 --- [NettyClientSelector_RMROLE_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : channel valid false,channel:[id: 0xb381afae, L:/192.168.8.1:53496 ! R:/192.168.8.4:8099]
+21:03:53:950  INFO 8528 --- [NettyClientSelector_TMROLE_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : will destroy channel:[id: 0xf84b790d, L:/192.168.8.1:53492 ! R:/192.168.8.4:8099]
+21:03:53:950  INFO 8528 --- [NettyClientSelector_RMROLE_1_1] i.s.core.rpc.netty.NettyPoolableFactory  : will destroy channel:[id: 0xb381afae, L:/192.168.8.1:53496 ! R:/192.168.8.4:8099]
+21:03:53:950  INFO 8528 --- [NettyClientSelector_TMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : ChannelHandlerContext(AbstractNettyRemotingClient$ClientHandler#0, [id: 0xf84b790d, L:/192.168.8.1:53492 ! R:/192.168.8.4:8099]) will closed
+21:03:53:950  INFO 8528 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : ChannelHandlerContext(AbstractNettyRemotingClient$ClientHandler#0, [id: 0xb381afae, L:/192.168.8.1:53496 ! R:/192.168.8.4:8099]) will closed
+21:03:53:950  INFO 8528 --- [NettyClientSelector_TMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : ChannelHandlerContext(AbstractNettyRemotingClient$ClientHandler#0, [id: 0xf84b790d, L:/192.168.8.1:53492 ! R:/192.168.8.4:8099]) will closed
+21:03:53:950  INFO 8528 --- [NettyClientSelector_RMROLE_1_1] i.s.c.r.n.AbstractNettyRemotingClient    : ChannelHandlerContext(AbstractNettyRemotingClient$ClientHandler#0, [id: 0xb381afae, L:/192.168.8.1:53496 ! R:/192.168.8.4:8099]) will closed
+21:03:54:004 DEBUG 8528 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1] c.h.order.mapper.OrderMapper.updateById  : ==>  Preparing: UPDATE `order` SET status=?, pay_time=? WHERE id=?
+21:03:54:008  INFO 8528 --- [http-nio-8083-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+21:03:54:008  INFO 8528 --- [http-nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+21:03:54:011  INFO 8528 --- [http-nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+21:03:54:027 DEBUG 8528 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1] c.h.order.mapper.OrderMapper.updateById  : ==> Parameters: 2(Integer), 2025-08-04T21:03:53.952888800(LocalDateTime), 1952353859145953282(Long)
+21:03:54:029 DEBUG 8528 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-1] c.h.order.mapper.OrderMapper.updateById  : <==    Updates: 1
+21:03:54:040 DEBUG 8528 --- [http-nio-8083-exec-1] c.h.order.mapper.OrderMapper.selectById  : ==>  Preparing: SELECT id,total_fee,payment_type,user_id,status,create_time,pay_time,consign_time,end_time,close_time,comment_time,update_time FROM `order` WHERE id=?
+21:03:54:040 DEBUG 8528 --- [http-nio-8083-exec-1] c.h.order.mapper.OrderMapper.selectById  : ==> Parameters: 1952353859145953282(Long)
+21:03:54:057 DEBUG 8528 --- [http-nio-8083-exec-1] c.h.order.mapper.OrderMapper.selectById  : <==      Total: 1
+21:04:07:258  WARN 8528 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Start destroying common HttpClient
+21:04:07:259  WARN 8528 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Start destroying Publisher
+21:04:07:259  WARN 8528 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Destruction of the end
+21:04:07:259  WARN 8528 --- [Thread-1] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Destruction of the end
+21:04:07:264  INFO 8528 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] o.s.a.r.l.SimpleMessageListenerContainer : Waiting for workers to finish.
+21:04:08:100  INFO 8528 --- [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] o.s.a.r.l.SimpleMessageListenerContainer : Successfully waited for workers to finish.
+21:04:08:414  INFO 8528 --- [SpringContextShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registering from Nacos Server now...
+21:04:08:417  INFO 8528 --- [SpringContextShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registration finished.
+21:04:08:742  INFO 8528 --- [SpringContextShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown rpc client, set status to shutdown
+21:04:08:743  INFO 8528 --- [SpringContextShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown client event executor java.util.concurrent.ScheduledThreadPoolExecutor@2721514e[Running, pool size = 2, active threads = 2, queued tasks = 0, completed tasks = 0]
+21:04:08:743  INFO 8528 --- [SpringContextShutdownHook] com.alibaba.nacos.common.remote.client   : Close current connection 1754312597181_192.168.8.1_53512
+21:04:08:745  INFO 8528 --- [nacos-grpc-client-executor-16] c.a.n.c.remote.client.grpc.GrpcClient    : [1754312597181_192.168.8.1_53512]Ignore complete event,isRunning:false,isAbandon=false
+21:04:08:748  INFO 8528 --- [SpringContextShutdownHook] c.a.n.c.remote.client.grpc.GrpcClient    : Shutdown grpc executor java.util.concurrent.ThreadPoolExecutor@40cf2a81[Running, pool size = 5, active threads = 0, queued tasks = 0, completed tasks = 17]
+21:04:08:753  INFO 8528 --- [SpringContextShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+21:04:08:766  INFO 8528 --- [SpringContextShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+21:04:08:768  INFO 8528 --- [SpringContextShutdownHook] o.s.a.r.l.SimpleMessageListenerContainer : Shutdown ignored - container is already stopped

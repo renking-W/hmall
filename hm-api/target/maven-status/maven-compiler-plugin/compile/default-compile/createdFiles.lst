@@ -1,0 +1,14 @@
+com\hmall\api\client\CartClient.class
+com\hmall\api\client\UserClient.class
+com\hmall\api\config\DefaultLogConfig.class
+com\hmall\api\client\OrderClient.class
+com\hmall\api\dto\enums\UserStatus.class
+com\hmall\api\config\DefaultLogConfig$1.class
+com\hmall\api\fallback\CartClientFallBack$1.class
+com\hmall\api\dto\Order.class
+com\hmall\api\HmApiApplication.class
+com\hmall\api\dto\ItemDTO.class
+com\hmall\api\dto\OrderDetailDTO.class
+com\hmall\api\client\itemClient.class
+com\hmall\api\dto\User.class
+com\hmall\api\fallback\CartClientFallBack.class

@@ -1,0 +1,10 @@
+com\hmall\itemservice\domain\query\ItemPageQuery.class
+com\hmall\itemservice\controller\ItemController.class
+com\hmall\itemservice\mapper\ItemMapper.class
+com\hmall\itemservice\domain\dto\ItemDTO.class
+com\hmall\itemservice\controller\SearchController.class
+com\hmall\itemservice\service\impl\ItemServiceImpl.class
+com\hmall\itemservice\domain\dto\OrderDetailDTO.class
+com\hmall\itemservice\service\IItemService.class
+com\hmall\itemservice\domain\po\Item.class
+com\hmall\itemservice\ItemServiceApplication.class

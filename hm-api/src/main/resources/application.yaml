@@ -1,0 +1,15 @@
+server:
+  port: 9090
+spring:
+  application:
+    name: api-service
+logging:
+  level:
+    com.hmall: debug
+  pattern:
+    dateformat: HH:mm:ss:SSS
+  file:
+    path: "logs/${spring.application.name}"
+feign:
+  okhttp:
+    enabled: true

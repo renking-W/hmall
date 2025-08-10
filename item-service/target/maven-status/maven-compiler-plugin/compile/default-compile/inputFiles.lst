@@ -1,0 +1,10 @@
+D:\study\code\HmallTest\hmall\item-service\src\main\java\com\hmall\itemservice\domain\dto\OrderDetailDTO.java
+D:\study\code\HmallTest\hmall\item-service\src\main\java\com\hmall\itemservice\service\IItemService.java
+D:\study\code\HmallTest\hmall\item-service\src\main\java\com\hmall\itemservice\domain\dto\ItemDTO.java
+D:\study\code\HmallTest\hmall\item-service\src\main\java\com\hmall\itemservice\domain\po\Item.java
+D:\study\code\HmallTest\hmall\item-service\src\main\java\com\hmall\itemservice\domain\query\ItemPageQuery.java
+D:\study\code\HmallTest\hmall\item-service\src\main\java\com\hmall\itemservice\controller\SearchController.java
+D:\study\code\HmallTest\hmall\item-service\src\main\java\com\hmall\itemservice\controller\ItemController.java
+D:\study\code\HmallTest\hmall\item-service\src\main\java\com\hmall\itemservice\ItemServiceApplication.java
+D:\study\code\HmallTest\hmall\item-service\src\main\java\com\hmall\itemservice\service\impl\ItemServiceImpl.java
+D:\study\code\HmallTest\hmall\item-service\src\main\java\com\hmall\itemservice\mapper\ItemMapper.java

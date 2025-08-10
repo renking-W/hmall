@@ -1,0 +1,10 @@
+feign:
+  okhttp:
+    enabled: true # 开启OKHttp连接池支持
+hm:
+  swagger:
+    title: 购物车服务接口文档
+    desc: "购物车接口文档"
+    package: com.hmall.cartservice.controller
+  db:
+    database: hmall-cart
